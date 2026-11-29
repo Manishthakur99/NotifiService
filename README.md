@@ -172,7 +172,7 @@ sequenceDiagram
             W->>D: Reload ticket and save SUCCESS
         else Transport rejects
             S-->>W: Error
-            W->>W: Log error; leave status unchanged
+            W->>W: Log error and leave status unchanged
         end
     end
 ```
